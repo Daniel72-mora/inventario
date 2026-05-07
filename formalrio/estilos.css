@@ -1,0 +1,166 @@
+* {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: sans-serif;
+            background: #f5f5f5;
+            color: #222;
+            padding: 2rem;
+        }
+
+        h1 {
+            font-size: 1.5rem;
+            margin-bottom: 1.5rem;
+        }
+
+        section {
+            background: #fff;
+            border: 1px solid #ddd;
+            padding: 1.5rem;
+            margin-bottom: 1.5rem;
+        }
+
+        fieldset {
+            border: none;
+            display: grid;
+            grid-template-columns: 2fr 1fr 1fr;
+            gap: 1rem;
+        }
+
+        @media (max-width: 600px) {
+            fieldset {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        label {
+            display: flex;
+            flex-direction: column;
+            gap: 0.3rem;
+            font-size: 0.85rem;
+            font-weight: 600;
+        }
+
+        input {
+            padding: 0.5rem;
+            border: 1px solid #ccc;
+            border-radius: 3px;
+            font-size: 0.9rem;
+        }
+
+        input:focus {
+            outline: 2px solid #333;
+            border-color: transparent;
+        }
+
+        ul.actions {
+            list-style: none;
+            display: flex;
+            gap: 0.5rem;
+            margin-top: 1rem;
+        }
+
+        button {
+            padding: 0.5rem 1.2rem;
+            border: none;
+            border-radius: 3px;
+            font-size: 0.85rem;
+            cursor: pointer;
+        }
+
+        .btn-guardar {
+            background: #222;
+            color: #fff;
+        }
+
+        .btn-guardar:hover {
+            background: #444;
+        }
+
+        .btn-limpiar {
+            background: #eee;
+            color: #333;
+        }
+
+        .btn-limpiar:hover {
+            background: #ddd;
+        }
+
+        .resumen {
+            display: flex;
+            gap: 2rem;
+            font-size: 0.85rem;
+            color: #555;
+            margin-bottom: 1.5rem;
+        }
+
+        .resumen strong {
+            color: #222;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        th, td {
+            text-align: left;
+            padding: 0.6rem 0.8rem;
+            border-bottom: 1px solid #eee;
+            font-size: 0.85rem;
+        }
+
+        th {
+            background: #222;
+            color: #fff;
+            font-size: 0.75rem;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+        }
+
+        tbody tr:hover {
+            background: #fafafa;
+        }
+
+        .btn-eliminar {
+            background: none;
+            border: none;
+            color: #999;
+            cursor: pointer;
+            padding: 0.2rem;
+            font-size: 1.1rem;
+        }
+
+        .btn-eliminar:hover {
+            color: #c00;
+        }
+
+        .vacio {
+            text-align: center;
+            padding: 2rem;
+            color: #999;
+        }
+
+        .json-label {
+            font-size: 0.75rem;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            color: #999;
+            margin-bottom: 0.5rem;
+        }
+
+        pre.json-block {
+            background: #222;
+            color: #a8db8f;
+            padding: 1rem;
+            border-radius: 3px;
+            font-size: 0.8rem;
+            overflow-x: auto;
+            white-space: pre-wrap;
+            word-break: break-word;
+            max-height: 300px;
+            overflow-y: auto;
+        }

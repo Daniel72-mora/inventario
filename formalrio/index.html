@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inventario</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+    <h1>Inventario</h1>
+
+    <section>
+        <form id="formulario">
+            <fieldset>
+                <label>
+                    Nombre
+                    <input type="text" id="nombre" placeholder="Nombre del producto" required>
+                </label>
+                <label>
+                    Precio
+                    <input type="number" id="precio" placeholder="0.00" step="0.01" min="0" required>
+                </label>
+                <label>
+                    Cantidad
+                    <input type="number" id="cantidad" placeholder="0" min="0" required>
+                </label>
+            </fieldset>
+            <ul class="actions">
+                <li><button type="submit" class="btn-guardar">Guardar producto</button></li>
+                <li><button type="reset" class="btn-limpiar">Limpiar</button></li>
+            </ul>
+        </form>
+    </section>
+
+    <p class="resumen">
+        Productos: <strong id="totalProductos">0</strong>
+        &nbsp;&nbsp;
+        Valor total: <strong id="valorTotal">$0.00</strong>
+    </p>
+
+    <section>
+        <table>
+            <thead>
+                <tr>
+                    <th>#</th>
+                    <th>Producto</th>
+                    <th>Precio</th>
+                    <th>Cantidad</th>
+                    <th>Subtotal</th>
+                    <th></th>
+                </tr>
+            </thead>
+            <tbody id="cuerpoTabla"></tbody>
+        </table>
+        <p class="vacio" id="vacio">Sin productos registrados</p>
+    </section>
+
+    <section>
+        <p class="json-label">Inventario JSON</p>
+        <pre class="json-block" id="jsonSalida">[]</pre>
+    </section>
+
+    <script src="index.js">
+        
+    </script>
+</body>
+</html>
